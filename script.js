@@ -200,7 +200,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const location = String(data.get("location") || "").trim() || "Not specified";
 
     const message = [
-      "Hi Flashlyy! I'd like to book a shoot:",
+      "Hi Afreez! I'd like to book a shoot:",
       `• Name: ${name}`,
       `• Phone: ${phone}`,
       `• Ceremony / Package: ${pkg}`,
