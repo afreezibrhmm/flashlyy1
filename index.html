@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLASHLYY — Photography &amp; Videography</title>
+  <meta name="description" content="Flashlyy Photography & Videography — Birthday Shoots, Bridal Shoots, Groom Showers, Baby Showers, Weddings, and Camera & iPhone Exposure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Line -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Brief Studio Intro Curtain -->
+  <div class="intro-curtain" id="introCurtain" aria-hidden="true">
+    <div class="intro-inner">
+      <img src="assets/images/logo.jpg" alt="" class="intro-logo" />
+      <span>FLASHLYY</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Flashlyy Home">
+        <img src="assets/images/logo.jpg" alt="Flashlyy Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">FLASHLYY</span>
+          <span class="brand-sub">Photography &amp; Videography</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#packages">Packages</a>
+        <a href="#exposure">Camera &amp; iPhone</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#booking" class="btn btn-sm btn-dark">Book a Shoot</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#packages">Packages</a>
+      <a href="#exposure">Camera &amp; iPhone Exposure</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#booking" class="btn btn-dark">Book a Shoot</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="hero-ambient hero-ambient-secondary" aria-hidden="true"></div>
+      <div class="container hero-center">
+        <div class="hero-crest hero-anim" style="--d: 0.02s">
+          <span class="crest-ring" aria-hidden="true"></span>
+          <img src="assets/images/logo.jpg" alt="Flashlyy Monogram" />
+        </div>
+        <div class="hero-pill hero-anim" style="--d: 0.08s">
+          <span class="pulse-dot"></span> Now Booking Weddings &amp; Ceremonies
+        </div>
+        <h1 class="hero-title">
+          <span class="line-mask"><span class="line-inner" style="--ld: 0.14s">Timeless Frames.</span></span>
+          <span class="line-mask"><span class="line-inner" style="--ld: 0.24s"><em class="gold-shimmer">Instant Stories.</em></span></span>
+        </h1>
+        <p class="hero-lead hero-anim" style="--d: 0.34s">
+          Editorial wedding &amp; ceremony photography with same-day reels captured on full-frame cameras and iPhone.
+        </p>
+        <div class="hero-actions hero-anim" style="--d: 0.42s">
+          <a href="#packages" class="btn btn-dark btn-shimmer">Explore Packages</a>
+          <a href="#exposure" class="btn btn-outline">Camera &amp; iPhone Exposure</a>
+        </div>
+        <div class="hero-highlights hero-anim" style="--d: 0.52s">
+          <div class="highlight-item">
+            <strong>Marriage First</strong>
+            <span>Weddings, Bridal, Groom &amp; Couple Portraits</span>
+          </div>
+          <div class="highlight-item">
+            <strong>Dual Exposure</strong>
+            <span>Pro Camera + iPhone Reels</span>
+          </div>
+          <div class="highlight-item">
+            <strong>All Ceremonies</strong>
+            <span>House Warming, Rituals, Birthdays &amp; Showers</span>
+          </div>
+        </div>
+        <a href="#packages" class="scroll-cue hero-anim" style="--d: 0.62s" aria-label="Scroll to packages">
+          <span>Scroll</span>
+          <span class="scroll-line"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Editorial Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Marriage Shoots</span><span class="dot">&diams;</span>
+        <span>Bridal Shoots</span><span class="dot">&diams;</span>
+        <span>Groom Showers</span><span class="dot">&diams;</span>
+        <span>House Warming &amp; Rituals</span><span class="dot">&diams;</span>
+        <span>Birthday Shoots</span><span class="dot">&diams;</span>
+        <span>Baby Showers</span><span class="dot">&diams;</span>
+        <span>Camera &amp; iPhone Exposure</span><span class="dot">&diams;</span>
+        <span>Marriage Shoots</span><span class="dot">&diams;</span>
+        <span>Bridal Shoots</span><span class="dot">&diams;</span>
+        <span>Groom Showers</span><span class="dot">&diams;</span>
+        <span>House Warming &amp; Rituals</span><span class="dot">&diams;</span>
+        <span>Birthday Shoots</span><span class="dot">&diams;</span>
+        <span>Baby Showers</span><span class="dot">&diams;</span>
+        <span>Camera &amp; iPhone Exposure</span><span class="dot">&diams;</span>
+      </div>
+    </div>
+
+    <!-- Packages Section -->
+    <section class="section packages-section" id="packages">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Curated Packages</span>
+            <h2>Every Ceremony, Clearly Captured</h2>
+          </div>
+          <p>
+            Short, transparent packages—led by our signature Marriage &amp; Wedding coverage.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <!-- 1. Marriage Shoots (First Preference) -->
+          <article class="package-card package-card-wide package-card-featured reveal" style="--delay: 0.05s">
+            <div class="package-img-wrap">
+              <img src="assets/images/marriage-cover.jpg" alt="Marriage shoot bridal henna, jewelry, and groom suit detail" loading="lazy" />
+              <span class="package-num">01 &middot; Signature</span>
+            </div>
+            <div class="package-body">
+              <div>
+                <h3>Marriage Shoots</h3>
+                <p>Full wedding day storytelling, timeless couple portraits, candid rituals, and cinematic highlight reels.</p>
+                <ul class="package-tags">
+                  <li>Full-Day Coverage</li>
+                  <li>Unlimited Photos</li>
+                  <li>Edited Couple Portraits</li>
+                  <li>Highlight</li>
+                  <li>Reels</li>
+                </ul>
+              </div>
+              <button class="btn-link select-pkg" data-package="Marriage Shoots">Book Marriage Shoot <span>&rarr;</span></button>
+            </div>
+          </article>
+
+          <!-- 2. Bridal Shoots -->
+          <article class="package-card reveal" style="--delay: 0.12s">
+            <div class="package-img-wrap">
+              <img src="assets/images/bridal-shoot.jpg" alt="Bride to be outdoor floral setup" loading="lazy" />
+              <span class="package-num">02</span>
+            </div>
+            <div class="package-body">
+              <div>
+                <h3>Bridal Shoots</h3>
+                <p>Editorial bridal portraits, bridal decor details, and candid moments.</p>
+                <ul class="package-tags">
+                  <li>Bridal Portraits</li>
+                  <li>Highlight &amp; Reels</li>
+                  <li>Unlimited Photos</li>
+                </ul>
+              </div>
+              <button class="btn-link select-pkg" data-package="Bridal Shoots">Book Bridal Shoot <span>&rarr;</span></button>
+            </div>
+          </article>
+
+          <!-- 3. Groom Showers -->
+          <article class="package-card reveal" style="--delay: 0.18s">
+            <div class="package-img-wrap">
+              <img src="assets/images/groom-ceremony.jpg" alt="Traditional groom ceremony and rituals" loading="lazy" />
+              <span class="package-num">03</span>
+            </div>
+            <div class="package-body">
+              <div>
+                <h3>Groom Showers</h3>
+                <p>Traditional rituals, haldi &amp; blessing moments, and candid frames with family and friends.</p>
+                <ul class="package-tags">
+                  <li> Event Coverage</li>
+                  <li>Groom Portraits</li>
+                  <li>Highlight &amp; Reel</li>
+                </ul>
+              </div>
+              <button class="btn-link select-pkg" data-package="Groom Showers">Book Groom Shower <span>&rarr;</span></button>
+            </div>
+          </article>
+
+          <!-- 4. Birthday Shoots -->
+          <article class="package-card reveal" style="--delay: 0.24s">
+            <div class="package-img-wrap">
+              <img src="assets/images/birthday-shoot.jpg" alt="Outdoor birthday photoshoot" loading="lazy" />
+              <span class="package-num">04</span>
+            </div>
+            <div class="package-body">
+              <div>
+                <h3>Birthday Shoots</h3>
+                <p>Joyful cake-cut candids, themed picnic or studio portraits, and lively highlight reels.</p>
+                <ul class="package-tags">
+                  <li>2–4 Hr Coverage</li>
+                  <li>Edited Portraits</li>
+                  <li>Highlight &amp; Reel
+                    (Based on contents)
+                  </li>
+                </ul>
+              </div>
+              <button class="btn-link select-pkg" data-package="Birthday Shoots">Book Birthday Shoot <span>&rarr;</span></button>
+            </div>
+          </article>
+
+          <!-- 5. Baby Shower & Milestones -->
+          <article class="package-card reveal" style="--delay: 0.3s">
+            <div class="package-img-wrap">
+              <img src="assets/images/baby-shower.jpg" alt="Baby milestone outdoor photoshoot" loading="lazy" />
+              <span class="package-num">05</span>
+            </div>
+            <div class="package-body">
+              <div>
+                <h3>Baby Shower &amp; Milestones</h3>
+                <p>Warm maternity, baby shower, and first-birthday storytelling in soft, natural light.</p>
+                <ul class="package-tags">
+                  <li>Baby Shower</li>
+                  <li>1st Birthday</li>
+                  <li>Family Portraits</li>
+                </ul>
+              </div>
+              <button class="btn-link select-pkg" data-package="Baby Shower & Milestones">Book Baby Shower <span>&rarr;</span></button>
+            </div>
+          </article>
+
+          <!-- 6. Rituals & House Warming Ceremony -->
+          <article class="package-card package-card-wide package-card-full reveal" style="--delay: 0.36s">
+            <div class="package-img-wrap">
+              <img src="assets/images/ritual-ceremony.jpg" alt="Traditional puja and house warming ceremony rituals" loading="lazy" />
+              <span class="package-num">06</span>
+            </div>
+            <div class="package-body">
+              <div>
+                <h3>Rituals &amp; House Warming Ceremony</h3>
+                <p>Sacred house warming (Griha Pravesam), traditional pujas, naming ceremonies, and family blessings captured with respect and clarity.</p>
+                <ul class="package-tags">
+                  <li>House Warming</li>
+                  <li>Puja &amp; Rituals</li>
+                  <li>Family &amp; Candid</li>
+                  <li>Highlight &amp; Reels</li>
+                  <li>Drone Coverage</li>
+                </ul>
+              </div>
+              <button class="btn-link select-pkg" data-package="Rituals & House Warming Ceremony">Book Ritual / House Warming <span>&rarr;</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Camera & iPhone Exposure Section -->
+    <section class="section exposure-section" id="exposure">
+      <div class="container exposure-grid">
+        <div class="exposure-media reveal">
+          <div class="exposure-frame">
+            <img src="assets/images/camera-iphone.jpg" alt="Full-frame Sony camera, prime lenses, and iPhone Pro setup" loading="lazy" />
+            <div class="exposure-floating-pill">
+              <span class="pulse-dot"></span> Dual-System Studio Kit
+            </div>
+          </div>
+        </div>
+
+        <div class="exposure-content reveal" style="--delay: 0.12s">
+          <span class="eyebrow">Dual Shooting Standard</span>
+          <h2>Camera &amp; iPhone Exposure</h2>
+          <p class="section-sub">
+            Choose classic cinema-grade camera coverage, instant iPhone Pro storytelling, or combine both for complete event coverage.
+          </p>
+
+          <div class="exposure-cards">
+            <div class="exposure-card">
+              <div class="exposure-badge">Pro Camera</div>
+              <h3>Full-Frame Camera Exposure</h3>
+              <ul>
+                <li>Sharp portraits </li>
+                <li>High-resolution files</li>
+                <li>Balanced color grading for timeless keepsakes</li>
+              </ul>
+            </div>
+
+            <div class="exposure-card">
+              <div class="exposure-badge accent">iPhone Pro</div>
+              <h3>iPhone Exposure &amp; Reels</h3>
+              <ul>
+                <li>4K reels &amp; candid behind-the-scenes</li>
+                <li>Same-day delivery ready for Instagram &amp; WhatsApp</li>
+                <li>Unobtrusive coverage for lively moments</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exposure-cta">
+            <button class="btn btn-dark btn-shimmer select-exposure" data-exposure="Camera + iPhone Exposure">Book Combined Coverage</button>
+            <span class="exposure-note">Available standalone or as a combined add-on</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Selected Work</span>
+            <h2>Moments in Focus</h2>
+          </div>
+          <div class="gallery-filters" role="tablist" aria-label="Gallery Categories">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="celebrations">Celebrations</button>
+            <button class="filter-btn" data-filter="ceremonies">Ceremonies</button>
+            <button class="filter-btn" data-filter="couples">Couples</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item reveal" style="--delay: 0.04s" data-category="couples">
+            <img src="assets/images/marriage-cover.jpg" alt="Couple editorial portrait" loading="lazy" />
+            <figcaption><span>Couple Editorial</span><small>View &nearr;</small></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 0.08s" data-category="celebrations">
+            <img src="assets/images/birthday-shoot.jpg" alt="Birthday picnic shoot" loading="lazy" />
+            <figcaption><span>Birthday Shoot</span><small>View &nearr;</small></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 0.12s" data-category="celebrations">
+            <img src="assets/images/bridal-shoot.jpg" alt="Bridal shower decor and setup" loading="lazy" />
+            <figcaption><span>Bridal Shoot</span><small>View &nearr;</small></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 0.16s" data-category="ceremonies">
+            <img src="assets/images/groom-ceremony.jpg" alt="Groom shower ceremony" loading="lazy" />
+            <figcaption><span>Groom Shower</span><small>View &nearr;</small></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 0.2s" data-category="celebrations">
+            <img src="assets/images/baby-shower.jpg" alt="Baby milestone portrait" loading="lazy" />
+            <figcaption><span>Baby Shower &amp; Milestones</span><small>View &nearr;</small></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 0.24s" data-category="ceremonies">
+            <img src="assets/images/ritual-ceremony.jpg" alt="Traditional ritual flame" loading="lazy" />
+            <figcaption><span>Traditional Rituals</span><small>View &nearr;</small></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 0.28s" data-category="couples">
+            <img src="assets/images/couple-bw.jpg" alt="Monochrome couple portrait" loading="lazy" />
+            <figcaption><span>Monochrome Romance</span><small>View &nearr;</small></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 0.32s" data-category="ceremonies">
+            <img src="assets/images/camera-iphone.jpg" alt="Camera and iPhone Pro kit" loading="lazy" />
+            <figcaption><span>Camera &amp; iPhone Exposure</span><small>View &nearr;</small></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simple 3-Step Process -->
+    <section class="section steps-section">
+      <div class="container">
+        <div class="steps-grid">
+          <div class="step-card reveal" style="--delay: 0.05s">
+            <span class="step-num">01</span>
+            <h3>Choose Ceremony</h3>
+            <p>Select Marriage, Bridal, Groom Shower, House Warming, Birthday, or Baby Shower.</p>
+          </div>
+          <div class="step-card reveal" style="--delay: 0.14s">
+            <span class="step-num">02</span>
+            <h3>Pick Exposure</h3>
+            <p>Opt for Pro Camera, iPhone Exposure, or both together.</p>
+          </div>
+          <div class="step-card reveal" style="--delay: 0.23s">
+            <span class="step-num">03</span>
+            <h3>Receive &amp; Relive</h3>
+            <p>Get same-day social reels and crisp, color-graded galleries.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section booking-section" id="booking">
+      <div class="container booking-wrap">
+        <div class="booking-info reveal">
+          <span class="eyebrow">Reserve Your Date</span>
+          <h2>Quick Booking Inquiry</h2>
+          <p class="section-sub">
+            Share your event details below—every enquiry is sent directly to our WhatsApp for a fast quote.
+          </p>
+          <div class="brand-badge-box">
+            <img src="assets/images/logo.jpg" alt="Flashlyy Photography & Videography" />
+            <div>
+              <strong>FLASHLYY</strong>
+              <span>WhatsApp: +91 79753 94745</span>
+            </div>
+          </div>
+          <div class="direct-contact-links">
+            <a href="https://wa.me/917975394745?text=Hi%20Flashlyy%2C%20I%20would%20like%20to%20enquire%20about%20a%20shoot." target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Chat on WhatsApp</a>
+            <a href="https://instagram.com/flashlyy" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Instagram: @flashlyy</a>
+          </div>
+        </div>
+
+        <form class="booking-form reveal" style="--delay: 0.12s" id="bookingForm">
+          <div class="form-row">
+            <label>
+              Your Name
+              <input type="text" name="name" placeholder="Your Name" required />
+            </label>
+            <label>
+              Phone / WhatsApp
+              <input type="tel" name="phone" placeholder="Phone Number" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Ceremony / Package
+              <select name="package" id="packageSelect" required>
+                <option value="Marriage Shoots">Marriage Shoots</option>
+                <option value="Bridal Shoots">Bridal Shoots</option>
+                <option value="Groom Showers">Groom Showers</option>
+                <option value="Birthday Shoots">Birthday Shoots</option>
+                <option value="Baby Shower & Milestones">Baby Shower &amp; Milestones</option>
+                <option value="Rituals & House Warming Ceremony">Rituals &amp; House Warming Ceremony</option>
+              </select>
+            </label>
+
+            <label>
+              Exposure Preference
+              <select name="exposure" id="exposureSelect" required>
+                <option value="Camera + iPhone Exposure">Camera + iPhone Exposure</option>
+                <option value="Pro Camera Only">Pro Camera Only</option>
+                <option value="iPhone Exposure Only">iPhone Exposure Only</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Event Date
+              <input type="date" name="date" required />
+            </label>
+            <label>
+              Location / Venue
+              <input type="text" name="location" placeholder="City or venue name" />
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-dark btn-full btn-shimmer">Send Enquiry on WhatsApp</button>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">&lsaquo;</button>
+    <img src="" alt="" id="lightboxImg" />
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">&rsaquo;</button>
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>FLASHLYY</strong>
+        <span>Photography &amp; Videography</span>
+      </div>
+      <div class="footer-links">
+        <a href="#packages">Packages</a>
+        <a href="#exposure">Camera &amp; iPhone</a>
+        <a href="#gallery">Gallery</a>
+        <a href="https://wa.me/917975394745" target="_blank" rel="noopener noreferrer">WhatsApp: 7975394745</a>
+        <a href="https://instagram.com/flashlyy" target="_blank" rel="noopener noreferrer">Instagram: @flashlyy</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Flashlyy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
